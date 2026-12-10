@@ -1,0 +1,10 @@
+Package: vip.encrize.orclient
+Name: ORClient
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Ultra-light OpenRouter chat client for iOS 12 (no WebView, no third-party frameworks)
+Maintainer: admin
+Author: admin
+Section: Utilities
+Depends: firmware (>= 12.0)
+Icon: file:///Applications/ORClient.app/Icon-60@2x.png
